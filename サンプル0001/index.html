@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サクラ歯科技工所</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif; color: #333; }
+
+    /* ヘッダー */
+    header {
+      background: #1a4a6b;
+      color: white;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 { font-size: 1.4rem; letter-spacing: 0.05em; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 28px;
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+    nav a:hover { opacity: 1; }
+
+    /* ヒーロー */
+    .hero {
+      background: linear-gradient(135deg, #1a4a6b 0%, #2d7db3 100%);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h2 { font-size: 2.4rem; margin-bottom: 16px; }
+    .hero p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 32px; }
+    .hero a {
+      background: white;
+      color: #1a4a6b;
+      padding: 14px 36px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+    .hero a:hover { background: #e8f4fd; }
+
+    /* セクション共通 */
+    section { padding: 72px 40px; max-width: 1000px; margin: 0 auto; }
+    section h2 {
+      font-size: 1.8rem;
+      color: #1a4a6b;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 3px solid #2d7db3;
+      display: inline-block;
+    }
+    section p { margin-top: 20px; line-height: 1.9; color: #555; }
+
+    /* サービス */
+    #services { background: #f7fbff; max-width: 100%; padding: 72px 0; }
+    #services > div { max-width: 1000px; margin: 0 auto; padding: 0 40px; }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .service-card {
+      background: white;
+      border-radius: 12px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    .service-card .icon { font-size: 2.4rem; margin-bottom: 12px; }
+    .service-card h3 { font-size: 1rem; color: #1a4a6b; margin-bottom: 8px; }
+    .service-card p { font-size: 0.85rem; color: #777; margin-top: 0; }
+
+    /* 特徴 */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .feature {
+      background: #f0f7ff;
+      border-left: 4px solid #2d7db3;
+      border-radius: 8px;
+      padding: 20px 24px;
+    }
+    .feature h3 { color: #1a4a6b; margin-bottom: 8px; }
+    .feature p { font-size: 0.9rem; color: #666; margin-top: 0; }
+
+    /* お問い合わせ */
+    #contact { background: #1a4a6b; max-width: 100%; padding: 72px 0; color: white; }
+    #contact > div { max-width: 1000px; margin: 0 auto; padding: 0 40px; }
+    #contact h2 { color: white; border-bottom-color: rgba(255,255,255,0.4); }
+    #contact p { color: rgba(255,255,255,0.85); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .contact-item h3 { font-size: 0.85rem; opacity: 0.7; margin-bottom: 6px; }
+    .contact-item p { font-size: 1.1rem; color: white; margin-top: 0; }
+
+    /* フッター */
+    footer {
+      background: #0f2f45;
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🦷 サクラ歯科技工所</h1>
+  <nav>
+    <a href="#about">私たちについて</a>
+    <a href="#services">サービス</a>
+    <a href="#features">特徴</a>
+    <a href="#contact">お問い合わせ</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>確かな技術と丁寧な仕事で<br>患者様の笑顔を支えます</h2>
+  <p>歯科医院様のパートナーとして、高品質な歯科技工物をお届けします</p>
+  <a href="#contact">お問い合わせはこちら</a>
+</div>
+
+<section id="about">
+  <h2>私たちについて</h2>
+  <p>
+    サクラ歯科技工所は、2000年の創業以来、関東圏を中心に多くの歯科医院様と信頼関係を築いてまいりました。
+    熟練の歯科技工士が一つひとつの補綴物を丁寧に製作し、審美性・機能性・耐久性にこだわった技工物をご提供しています。
+    デジタル技術と伝統的な手技を融合させた製作体制で、短納期・高品質を実現しています。
+  </p>
+</section>
+
+<div id="services">
+  <div>
+    <h2>サービス</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="icon">👑</div>
+        <h3>クラウン・ブリッジ</h3>
+        <p>金属・ジルコニア・オールセラミックなど幅広く対応</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🦷</div>
+        <h3>義歯（入れ歯）</h3>
+        <p>部分義歯・総義歯、快適な装着感を追求した製作</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">⚙️</div>
+        <h3>インプラント上部構造</h3>
+        <p>各種インプラントメーカーに対応したアバットメント・冠</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">✨</div>
+        <h3>審美補綴</h3>
+        <p>ラミネートベニア・ホワイトニングトレーなど</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">💻</div>
+        <h3>CAD/CAM補綴</h3>
+        <p>デジタルデータによる精密な補綴物の設計・製作</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🛡️</div>
+        <h3>マウスピース</h3>
+        <p>スポーツ用・歯ぎしり防止用マウスガード</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+  <h2>選ばれる理由</h2>
+  <div class="features">
+    <div class="feature">
+      <h3>🕐 最短2日納品</h3>
+      <p>急患対応など、緊急時でも迅速に対応。スピードと品質を両立しています。</p>
+    </div>
+    <div class="feature">
+      <h3>🔬 高精度なデジタル製作</h3>
+      <p>最新のスキャナーとCAD/CAMシステムを導入し、ミクロン単位の精度を実現。</p>
+    </div>
+    <div class="feature">
+      <h3>👨‍⚕️ 経験豊富な技工士</h3>
+      <p>平均経験15年以上のベテラン技工士がすべての工程に携わります。</p>
+    </div>
+    <div class="feature">
+      <h3>📞 密なコミュニケーション</h3>
+      <p>担当技工士が直接ご相談に対応。修正・調整にも柔軟に対応します。</p>
+    </div>
+  </div>
+</section>
+
+<div id="contact">
+  <div>
+    <h2>お問い合わせ</h2>
+    <p>新規のお取引・ご相談はお気軽にご連絡ください。</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <h3>所在地</h3>
+        <p>〒101-0001<br>東京都千代田区桜町1-2-3</p>
+      </div>
+      <div class="contact-item">
+        <h3>電話</h3>
+        <p>03-1234-5678</p>
+      </div>
+      <div class="contact-item">
+        <h3>メール</h3>
+        <p>info@sakura-dental-lab.jp</p>
+      </div>
+      <div class="contact-item">
+        <h3>営業時間</h3>
+        <p>月〜金 9:00〜18:00<br>土 9:00〜13:00</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2024 サクラ歯科技工所 All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
